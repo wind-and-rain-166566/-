@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    .section2{
+        position: relative;
+        width: 100vw;
+        height: 100vh;
+        background:linear-gradient(to bottom,#880808,#aa2116,#ffb3a7);
+    }
+
+    .section2 .backGrond{
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+    .section2 .backGrond img{
+        position: absolute;
+        top: 0;
+        left: 320px;
+        width: 72%;
+        height: 100%;
+    }
+
+    .section2 .top{
+        display: flex;
+        width: 100%;
+        height: 250px;
+    }
+    .section2 .top .card1{
+        width: 400px;
+        height: 100%;
+    }
+    @keyframes img-Float{
+        0%{
+            transform: translate(40px, 128px) scale(1);
+        }
+        100%{
+            transform: translate(40px, 138px) scale(1.1);
+        }
+    }
+    .section2 .top .card1 img{
+        width: 70px;
+        height: 91px;
+        transform: translate(40px, 128px);
+        animation: img-Float .7s infinite alternate;
+    }
+    .section2 .top .card2{
+        width: 400px;
+        height: 100%;
+    }
+    .section2 .top .card2 .one{
+        color: transparent !important;
+        -webkit-background-clip: text !important;
+        background-clip: text;
+        background: linear-gradient(to right,#fc4a1a,#f7b733);
+        font-size: 30px;
+        transform: translate(-210px,50px);
+        letter-spacing: 3px;
+    }
+    .section2 .top .card2 .money{
+        width: 265px;
+        height: 128px;
+        margin-top: 65px;
+        background-image: url(./picture/图片2-3.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+        transform: translateX(-270px);
+    }
+    .section2 .top .card2 .money .tow{
+        font-size: 45px;
+        text-align: center;
+        line-height: 120px;
+        color: #FFF176;
+        letter-spacing: 2px;
+    }
+    .section2 .top .card3{
+        position: relative;
+        width: 950px;
+        height: 100%;
+    }
+    .section2 .top .card3 .slide{
+        position: fixed;
+        width: 990px;
+        height: 240px;
+        padding: 1px;
+        transform: translate(1240px,30px);
+        transition: all 1s;
+    }
+    .section2 .top .card3 .slide.active3{
+        transform: translate(-250px,30px);
+    }
+    .section2 .top .card3 .slide p{
+        color: transparent !important;
+        -webkit-background-clip: text !important;
+        background-clip: text !important;
+        background: linear-gradient(to right,#f0c,#333399);
+        font-size: 100px;
+        text-align: center;
+        margin-top: 30px;
+    }
+    .section2 .top .card3 .profile{
+        position: absolute;
+        right: -250px;
+        top: 0;
+        width: 150px;
+        height: 665px;
+        background-image: url('./picture/图片2-10.png');
+        background-repeat: no-repeat;
+        background-size: cover;
+        overflow: hidden;
+    }
+    .section2 .top .card3 .profile p{
+        color: transparent !important;
+        -webkit-background-clip: text !important;
+        background-clip: text !important;
+        background: linear-gradient(to right,#11998e,#38ef7d);
+        width: 95px;
+        margin-top: 196px;
+        margin-left: 33px;
+        font-size: 19px;
+    }
+    .section2 .content{
+        width: 100%;
+        height: 768px;
+        overflow: hidden;
+    }
+    .section2 .content .float{
+        display: flex;
+        width: 750px;
+        height: 90px;
+        margin: 30px auto;
+        transform: translateY(-55px);
+    }
+    .section2 .content .float .accessories1{
+        width: 125px;
+        height: 100%;
+    }
+    @keyframes Float{
+        0%{
+            transform: translate(110px,10px) rotate(0deg);
+        }
+        100%{
+            transform: translate(115px,20px) rotate(-6deg);
+        }
+    }
+    .section2 .content .float .accessories1 img{
+        width: 111px;
+        height: 85px;
+        transform: translate(110px,10px);
+        animation: Float 4s linear infinite alternate;
+    }
+    .section2 .content .float .entry{
+        width: 625px;
+        height: 100%;
+        overflow: hidden;
+    }
+    @keyframes Hidden{
+        0%{
+            transform: translate(465px,0);
+        }
+        100%{
+            transform: translate(0,0);
+        }
+    }
+    .section2 .content .float .entry p{
+        color: transparent !important;
+        -webkit-background-clip: text !important;
+        background-clip: text !important;
+        background: linear-gradient(to right,#00c3ff,#ffff1c);
+        font-size: 30px;
+        text-align: center;
+        line-height: 80px;
+        letter-spacing: 5px;
+        animation: Hidden 4s linear infinite;
+    }
+    .section2 .content .card-lucky{
+        position: relative;
+        width: 615px;
+        height: 565px;
+        margin: 0 auto;
+    }
+    .section2 .content .card-lucky .moneyLager{
+        position: absolute;
+        top: -125px;
+        left: 15px;
+        width: 100%;
+        height: 200px;
+    }
+    @keyframes scale{
+        0%{
+            transform: scale(1);
+        }
+        100%{
+            transform: scale(2);
+        }
+    }
+    @keyframes scale-l{
+        0%{
+            transform: scale(1) translateY(0);
+        }
+        100%{
+            transform: scale(3) translateY(10px);
+        }
+    }
+    .section2 .content .card-lucky .moneyLager p{
+        position: relative;
+        color: transparent !important;
+        -webkit-background-clip: text !important;
+        background-clip: text !important;
+        background: linear-gradient(to right,#f05b72,#f58f98,#ffe4e1);
+        font-size: 30px;
+        text-align: center;
+        line-height: 224px;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 1s ease,visibility 1s ease;
+        z-index: 50;
+    }
+    .section2 .content .card-lucky .moneyLager p.active2{
+        position: relative;
+        animation: scale .5s linear;
+        animation-fill-mode: forwards;
+        opacity: 1;
+        visibility: visible;
+        z-index: 5;
+    }
+    .section2 .content .card-lucky .moneyLager p.active4{
+        animation: scale-l 1.5s linear;
+        opacity: 1;
+        visibility: visible;
+    }
+    .section2 .content .card-lucky .accessories2{
+        position: absolute;
+        top: -37px;
+        left: 153px;
+        width: 100px;
+        height: 100px;
+        margin: 0 auto;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 1s ease,visibility 1s ease;
+    }
+    .section2 .content .card-lucky .accessories2.active{
+        opacity: 1;
+        visibility: visible;
+    }
+    .section2 .content .card-lucky .accessories2 img{
+        width: 330px;
+        height: 160px;
+    }
+    .section2 .content .card-lucky .accessories3{
+        position: absolute;
+        top: 40px;
+        left: 195px;
+        width: 255px;
+        height: 255px;
+        margin: 0 auto;
+        z-index: 7;
+    }
+     @keyframes Accessories{
+        0%{
+            transform: scale(1) rotateZ(5deg);
+        }
+        100%{
+            transform: scale(1.1) rotateZ(-5deg);
+        }
+    }
+    .section2 .content .card-lucky .accessories3 img{
+        width: 250px;
+        height: 250px;
+        animation: Accessories 1.8s linear infinite alternate;
+    }
+    .section2 .content .card-lucky .accessories4{
+        position: absolute;
+        bottom: -47px;
+        right: -616px;
+        width: 470px;
+        height: 485px;
+        margin: 0 auto;
+    }
+    .section2 .content .card-lucky .accessories4 img{
+        width: 488px;
+        height: 490px;
+        transition: all .5s;
+    }
+    .section2 .content .card-lucky .accessories4 img:hover{
+        transform: scale(1.1);
+    }
+    .section2 .content .card-lucky .accessories5{
+        position: absolute;
+        bottom: 190px;
+        left: -700px;
+        width: 312px;
+        height: 453px;
+        margin: 0 auto;
+    }
+    .section2 .content .card-lucky .accessories5 img{
+        width: 312px;
+        height: 453px;
+    }
+</style>
+<body>
+    <div class="section2">
+        <div class="backGrond">
+            <img src="./picture/图片2-7.png" alt="">
+        </div>
+        <div class="fomal">
+            <div class="top">
+                <div class="card1">
+                    <img src="./picture/图片8.png" alt="">
+                </div>
+                <div class="card2">
+                    <p class="one">当前财运：</p>
+                    <div class="money">
+                        <p class="tow">0元</p>
+                    </div>
+                </div>
+                <div class="card3">
+                    <div class="slide">
+                        <p>鸿运当头</p>
+                    </div>
+                    <div class="profile">
+                        <p>每一轮游戏有六次点击机会，六次之后再次点击财运归零，之后可以开启第二轮</p>
+                    </div>
+                </div>
+            </div>
+            <div class="content">
+                <div class="float">
+                    <div class="accessories1">
+                        <img src="./picture/图片2-5.png" alt="">
+                    </div>
+                    <div class="entry">
+                        <p>岁岁平安，年年如意</p>
+                    </div>
+                </div>
+                <div class="card-lucky">
+                    <div class="moneyLager">
+                        <p>+300元</p>
+                    </div>
+                    <div class="accessories2">
+                        <img src="./picture/图片2-6.png" alt="">
+                    </div>
+                    <div class="accessories3">
+                        <img src="./picture/图片2-2.png" alt="">
+                    </div>
+                    <div class="accessories4">
+                        <img src="./picture/图片2-8.png" alt="">
+                    </div>
+                    <div class="accessories5">
+                        <img src="./picture/图片2-9.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const arr =[
+            {entry:'财运+1,恭喜发财',sum:'100'},
+            {entry:'一马当先,步步高升',sum:'200'},
+            {entry:'福气满满，财运滚滚',sum:'400'},
+            {entry:'工位减半，工资加倍',sum:'800'},
+            {entry:'财运狂飙,存款爆表',sum:'1600'},
+            {entry:'财神点名,富贵速成',sum:'3200'},
+            {entry:'烦恼清零,快乐置顶',sum:'6400'},
+            {entry:'好运100%,烦恼0%',sum:'8000'},
+            {entry:'马到成功,万事如意',sum:'10000'},
+            {entry:'鸿运当头,万事胜意',sum:'20000'},
+            {entry:'昭昭如愿，岁岁安澜',sum:'50000'}
+        ]
+        const brr =[
+            'linear-gradient(to bottom,#f05b72,#f58f98,#ffe4e1)',
+            'linear-gradient(to top,#ff4c00,#ff7500,#fab27b)',
+            'linear-gradient(to bottom,#525f42,#6d8346,#abc88b)',
+            'linear-gradient(to right,#f12711,#f5af19)',
+            'linear-gradient(to bottom right,#ff4e50,#f9d423)',
+            'linear-gradient(to bottom right,#ff4b1f,#ff9068)',
+            'linear-gradient(to bottom right,#f46b45,#eea849)',
+            'linear-gradient(to bottom right,#ff0078,#f6efa7)'
+        ]
+        const lucky =document.querySelector('.section2 .content .card-lucky .accessories3')
+        const toW =document.querySelector('.section2 .top .card2 .money .tow')
+        const p1 =document.querySelector('.section2 .content .float .entry p')
+        const Accessories2 =document.querySelector('.section2 .content .card-lucky .accessories2')
+        const p2 =document.querySelector('.section2 .content .card-lucky .moneyLager p')
+        const sliDe =document.querySelector('.section2 .top .card3 .slide')
+        const backgroundcolor =document.querySelector('.section2')
+
+        let random =0
+        let clickNum =0
+        let Sum = 0
+        let i=1
+            lucky.addEventListener('click',function(){
+                if(i<7){
+                    random = parseInt(Math.random()*11)
+                    Sum +=+`${arr[random].sum}`
+                    let sumtring =Sum.toLocaleString()
+                    if(random===9||random===10){
+                        toW.innerHTML =`${sumtring}元`
+                        p1.innerHTML =`${arr[random].entry}`
+                        p2.innerHTML =`+${arr[random].sum}`
+                        sliDe.classList.add('active3')
+                        sliDe.innerHTML =`<p>${arr[random].entry}</p>`
+                    }
+                    else{
+                        toW.innerHTML =`${sumtring}元`
+                        p1.innerHTML =`${arr[random].entry}`
+                        p2.innerHTML =`+${arr[random].sum}`
+                    }
+                    clickNum++
+                    if(clickNum===1){
+                        if(random===10||random===9){
+                            Accessories2.classList.toggle('active')
+                            p2.classList.add('active4')
+                        }
+                        else{
+                            Accessories2.classList.toggle('active')
+                            p2.classList.toggle('active2')
+                        }
+                    }
+                    else{
+                        if(random!=9&&random!=10){
+                            Accessories2.classList.remove('active')
+                            sliDe.classList.remove('active3')
+                            p2.classList.remove('active4')
+                            sliDe.classList.add('active2')
+                            setTimeout(()=>{
+                                Accessories2.classList.add('active')
+                                p2.classList.add('active2')
+                            },300)
+                        }
+                        else{
+                            Accessories2.classList.remove('active')
+                            p2.classList.remove('active2')
+                            p2.classList.remove('active4')
+                            setTimeout(()=>{
+                                Accessories2.classList.add('active')
+                                p2.classList.add('active4')
+                            },300)
+                        }
+                    }
+                    let Random = parseInt(Math.random()*brr.length)
+                    backgroundcolor.style.background = brr[Random]
+                    i++
+                }
+                else{
+                    Sum =0
+                    i =1
+                    toW.innerHTML =`${Sum}元`
+                }
+            })
+           
+           
+    </script>
+</body>
+</html>

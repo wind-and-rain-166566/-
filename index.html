@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    ul,ol{
+        list-style: none;
+    }
+    .section1{
+        display: flex;
+        width: 100vw;
+        height: 100vh;
+        background-image: url('./picture/IMG_20260220_182857.jpg');
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .section1 .part1{
+        width: 450px;
+        height: 100%;
+    }
+    
+    .section1 .part1 .card{
+        position: relative;
+        width: 300px;
+        height: 403px;
+        border: 1px solid #990100;
+        border-radius: 60px;
+        transform: translate(117px,20px);
+    }
+    .section1 .part1 img{
+        height: 393px;
+        width: 427px;
+        margin-left: 7px;
+        margin-top: -47px;
+    }
+    .section1 .part1 .card .front{
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 300px;
+        height: 403px;
+        background-image: url(./picture/IMG_20260222_095719.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        box-shadow: 0 0 19px rgb(229 227 209 / 79%);
+        border-radius: 60px;
+        z-index: 2;
+        backface-visibility: hidden;
+        transition: all 1s;
+    }
+    .section1 .part1 .card:hover .front{
+        transform: rotateY(-180deg);
+    }
+    .section1 .part1 .card .backed{
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 300px;
+        height: 403px;
+        background: linear-gradient(to bottom right,#549688,#f4eac5);
+        transform: rotateY(180deg);
+        box-shadow: 0 0 19px rgb(229 227 209 / 79%);
+        border-radius: 60px;
+        z-index: 1;
+        backface-visibility: hidden;
+        transition: all 1s;
+    }
+    .section1 .part1 .card .backed .back-top{
+        width: 100%;
+        height: 290px;
+        background-color: #e4c6d0;
+        border-radius: 60px 60px 80px 80px;
+        overflow: hidden;
+    }
+    .section1 .part1 .card .backed .back-top .box{
+        width: 280px;
+        height: 50px;
+        margin: 60px auto;
+    }
+    .section1 .part1 .card .backed .back-top .box p{
+        color: #56765e;
+        font-size: 25px;
+    }
+    .section1 .part1 .card .backed .backed-bottom{
+        width: 175px;
+        height: 140px;
+    }
+    .section1 .part1 .card .backed .backed-bottom img{
+        display: block;
+        width: 175px;
+        height: 90px;
+        transform: translate(55px,55px);
+    }
+    .section1 .part1 .card:hover .backed{
+        transform: rotateY(0deg);
+    }
+    .section1 .part1 .acceses{
+        width: 40px;
+        height: 183px;
+        margin-left: 60px;
+        margin-top: 47px;
+        background-image: url('./picture/图片11.png');
+        background-repeat: no-repeat;
+        background-size: cover;
+        overflow: hidden;
+        transition: all 2s;
+    }
+    .section1 .part1 .acceses p{
+        width: 300px;
+        color: transparent !important;
+        -webkit-background-clip: text !important;
+        background-clip: text !important;
+        background:linear-gradient(to bottom right,#ff81b6,#9cffff);
+        font-size: 25px;
+        transform: translate(52px,75px);
+    }
+    .section1 .part1 .acceses:hover{
+        width: 350px;
+        transform: scale(1.3);
+    }
+    .section1 .part2 .back{
+        width: 900px;
+        height: 1000px;
+        background-color: #ffffff3d;
+        backdrop-filter: blur(12px);
+        box-shadow: 0 0 10px 5px rgb(200 167 167 / 65%);
+        border-radius: 18px;
+        margin: 10px 114px;
+    }
+    .section1 .part2 .back .title{
+        display: flex;
+    }
+    @keyframes rotate{
+        0%{
+            transform: translate(290px,0) rotate(0deg);
+        }
+        100%{
+            transform: translate(290px,0) rotate(360deg);
+        }
+    }
+    .section1 .part2 .back .title img{
+        width: 295px;
+        height: 295px;
+        transform: translate(290px,0);
+        animation: rotate 3s linear infinite;
+    }
+    @keyframes scroll{
+        0%{
+            transform: scale(1.0);
+        }
+        100%{
+            transform: scale(1.7)translate(80px,0);
+        }
+    }
+    .section1 .part2 .back .title p{
+        width: 600px;
+        height: 200px;
+        color: transparent !important;
+        -webkit-background-clip: text !important;
+        background-clip: text;
+        background:linear-gradient(to bottom,#f39770,#e9eeb9);
+        line-height: 160px;
+        font-size: 38px;
+        font-weight: 700;
+        margin-top: 62px;
+        margin-left: 42px;
+        animation: scroll 3s infinite;
+    }
+    .section1 .part2 .back .content{
+        width: 900px;
+        height: 700px;
+    }
+    
+    .section1 .part2 .back .content img{
+        width: 868px;
+        height: 133px;
+        margin-top: -25px;
+        margin-left: 5px;
+    }
+    .section1 .part2 .back .content .button{
+        width: 100%;
+        height: 400px;
+    }
+    @keyframes floata{
+        0%{
+            transform: translate(0,0);
+        }
+        100%{
+            transform: translate(0,7px);
+        }
+    }
+    .section1 .part2 .back .content .button .img-a{
+        width: 35px;
+        height: 51px;
+        margin: 0 421px;
+        animation: floata .6s linear infinite alternate;
+    }
+    @keyframes floatb{
+        0%{
+            transform: translate(0,0) rotateZ(-180deg);
+        }
+        100%{
+            transform: translate(0,7px) rotateZ(-180deg);
+        }
+    }
+    .section1 .part2 .back .content .button .img-b{
+        width: 35px;
+        height: 51px;
+        margin: 0 421px;
+        transform: rotateZ(-180deg);
+        animation: floatb .6s linear .6s infinite alternate;
+    }
+    .section1 .part2 .back .content .button .transForm{
+        width: 225px;
+        height: 210px;
+        margin: 0 auto;
+        margin-top: 50px;
+        margin-bottom: 10px;
+    }
+    .section1 .part2 .back .content .button .transForm img{
+        width: 225px;
+        height: 210px;
+        transition: all 1s;
+    }
+    .section1 .part2 .back .content .button .transForm img:hover{
+       transform: scale(1.6) translateY(-10px);
+    }
+
+    .section1 .part2 .back .content p{
+        font-size: 40px;
+        color: transparent !important;
+        -webkit-background-clip: text !important;
+        background-clip: text;
+        background:linear-gradient(to bottom,#ff4b1f,#ff9068);
+        margin-top: 20px;
+        text-align: center;
+    }
+    .section1 .part3{
+        width: 430px;
+        height: 100%;
+    }
+    .section1 .part3 .top{
+        width: 100%;
+        height: 526px;
+    }
+    .section1 .part3 .top img{
+        width: 488px;
+        height: 249px;
+        margin-left: -55px;
+    }
+    .section1 .part3 .bottom{
+        width: 100%;
+        height: 100px;
+    }
+    @keyframes house{
+        0%{
+            transform: rotate(0deg) translate(-220px,76px);
+        }
+        100%{
+            transform: rotate(10deg) translate(-225px,76px);
+        }
+    }
+    .section1 .part3 .bottom img{
+        height: 400px;
+        width: 433.5px;
+        margin: 10px 10px;
+        animation: house 2.5s ease 0s infinite alternate;
+    }
+
+</style>
+<body>
+    <div class="section1">
+        <div class="part1">
+            <img src="./picture/图片1.png" alt="">
+            <div class="card">
+                <div class="front"></div>
+                <div class="backed">
+                    <div class="back-top">
+                        <div class="box">
+                            <p>--新的一年，会有始料不及的运气,</p>
+                            <p>--也会有突如其来的惊喜</p>
+                        </div>
+                    </div>
+                    <div class="backed-bottom">
+                        <img src="./picture/图片10.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="acceses">
+                <p>新年接财运，好运连连</p>
+            </div>
+        </div>
+        <div class="part2">
+            <div class="back">
+                <div class="title">
+                    <img src="./picture/图片12.png" alt="">
+                    <p>财运接接接！</p>
+                </div>
+                <div class="content">
+                    <img src="./picture/图片6.png" alt="">
+                    <div class="button">
+                        <img src="./picture/图片7.png" alt="" class="img-a">
+                        <div class="transForm">
+                            <a href="./game.html">
+                                <img src="./picture/图片13.png" alt="">
+                            </a>
+                        </div>
+                        <img src="./picture/图片7.png" alt="" class="img-b">
+                    </div>
+                    <p>新的一年，新气象,</p>
+                    <p>快来看看你的财运吧！</p>
+                </div>
+            </div>
+        </div>
+        <div class="part3">
+            <div class="top">
+                <img src="./picture/图片9.png" alt="">
+            </div>
+            <div class="bottom">
+                <img src="./picture/图片2.png" alt="">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
